@@ -2,6 +2,17 @@
 
 Uma central local para duas apresentações: TV 01 (overview operacional) e TV 02 (performance das transportadoras). Esta versão começa sem dados de origem. Os indicadores dependem de um CSV compatível importado; não há conexão em tempo real.
 
+## Teste com dados fictícios
+
+Baixe os arquivos do repositório. Abra a central e use **Carregar CSV real** para selecionar **demonstracao.csv**. O nome do botão é o mesmo para qualquer arquivo. Os dados de exemplo foram gerados artificialmente para este portfólio e não representam a operação de nenhuma empresa.
+
+- A base contém 84 rotas, quatro transportadoras fictícias e sete dias de janeiro de 2026.
+- O último dia mostra 1.443 entregues em 1.548 despachados, ou 93,22%.
+- Selecione de 01/01/2026 até 07/01/2026 para conferir o período completo com 10.131 entregues em 10.894 despachados.
+- Abra a TV 01 para ver a taxa de sucesso e a TV 02 para comparar transportadoras. Também é possível salvar e testar cada tela offline.
+
+A taxa de sucesso é a soma dos entregues dividida pela soma dos despachados. O CSV usa ponto e vírgula como separador e não contém nomes de pessoas, endereços ou identificadores reais. Este é um projeto pessoal de demonstração.
+
 ## O que é necessário
 - Um navegador moderno no computador de controle.
 - Um CSV compatível com a exportação usada pela central. Para testes, use dados fictícios; use dados reais somente em ambiente autorizado.

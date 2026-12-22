@@ -1,0 +1,6 @@
+*.csv
+!demonstracao.csv
+*.xlsx
+*.xls
+*.tsv
+*-offline.html
